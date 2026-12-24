@@ -1,0 +1,9 @@
+services:
+  are:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - are-data:/app/data
+volumes:
+  are-data:
